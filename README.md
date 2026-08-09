@@ -1,7 +1,7 @@
 # Algoritmos y Estructuras de Datos
 
 - Ejercicios y parciales resueltos de Algoritmos y Estructuras de Datos (cursada en el año 2026)
-- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, hay una versión '.zip'
+- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, hay una versión `.zip`. Link de descarga del .zip
 
 ## Herramientas
 

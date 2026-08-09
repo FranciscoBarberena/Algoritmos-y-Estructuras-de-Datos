@@ -2,3 +2,14 @@
 /Proyecto/AYED/build/classes/tp2/otros/*
 /Proyecto/AYED/nbproject/*
 /Proyecto/AYED/build/*
+# Archivos compilados
+/build/
+/dist/
+
+# Configuraciones privadas de NetBeans
+/nbproject/private/
+/nbproject/project.properties
+
+# Archivos de Eclipse
+.classpath
+.project
