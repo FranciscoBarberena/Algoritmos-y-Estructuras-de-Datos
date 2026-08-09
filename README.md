@@ -1,8 +1,36 @@
 # Algoritmos y Estructuras de Datos
 
+- Ejercicios y parciales resueltos de Algoritmos y Estructuras de Datos (cursada en el año 2026)
+- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, hay una versión '.zip'
+
+## Herramientas
+
+- [Guía de instalación de Eclipse.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Instalaci%C3%B3n%20eclipse)
+
+## Prácticas
+
+- [T.P 1 - Estructuras de control y estructuras de datos básicas en Java. Recursión](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp1)
+
+- [T.P 2 - Árboles binarios](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp2)
+
+- [T.P 3 - Árboles generales](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp3)
+
+- [T.P 4 - Tiempo de ejecución (INCOMPLETO)](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp4)
+
+- [T.P 5 - Grafos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp5)
+
+## Teoría
+
+- Diapositivas y explicaciones
+- Resumen teórico de árboles y cola de prioridades.
+
+
 ## Parciales
 
 ### Árboles
 
-- [Enunciados y resoluciones de parciales prácticos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/parcialesArboles)
+- [Enunciados y resoluciones de parciales](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/parcialesArboles)
 
+### Grafos
+
+- Enunciados y resoluciones de parciales
