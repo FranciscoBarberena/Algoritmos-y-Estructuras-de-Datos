@@ -1,11 +1,15 @@
 # Algoritmos y Estructuras de Datos
 
 - Ejercicios y parciales resueltos de Algoritmos y Estructuras de Datos (cursada en el año 2026).
-- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, hay una versión `.zip`. [Link de descarga del .zip](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Proyecto/AYED.zip)
+- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, hay una versión `.zip`. [Link al archivo .zip](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Proyecto/AYED.zip)
+- Programa de la materia
 
-## Herramientas
+## Parciales
 
-- [Guía de instalación de Eclipse.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Instalaci%C3%B3n%20eclipse)
+### Árboles
+- [Enunciados y resoluciones de parciales de árboles](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/parcialesArboles)
+### Grafos
+- [Enunciados y resoluciones de parciales de grafos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/parcialesGrafos)
 
 ## Prácticas
 
@@ -14,7 +18,8 @@
 - [T.P 1 - Listas](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp1)
 - [T.P 2 - Árboles binarios](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp2)
 - [T.P 3 - Árboles generales](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp3)
-- [T.P 4 - Tiempo de ejecución (INCOMPLETO)](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp4)
+- [T.P 4 - Tiempo de ejecución](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp4)
+    - Ejercicios adicionales de tiempo de ejecución
 - [T.P 5 - Grafos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp5)
 
 ### Ejercitaciones teóricas (sin resolución)
@@ -24,18 +29,16 @@
 
 ## Teoría
 
-- [Diapositivas y explicaciones.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Teor%C3%ADa/Clases)
-- [Resumen teórico de árboles y cola de prioridades.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Teor%C3%ADa/Resumen%20AYED%20-%20%C3%81rboles%20y%20Cola%20de%20prioridades.pdf)
+- [Diapositivas y explicaciones](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Teor%C3%ADa/Clases)
+- Repaso de matemática
+- Material que se puede llevar a rendir (sinopsis de estructuras y fórmulas matemáticas)
 
+## Resumen
+- [Resumen de árboles y cola de prioridades/HEAP.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Teor%C3%ADa/Resumen%20AYED%20-%20%C3%81rboles%20y%20Cola%20de%20prioridades.pdf)
 
-## Parciales
+## Herramientas
 
-### Árboles
-- [Enunciados y resoluciones de parciales de árboles](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/parcialesArboles)
-
-### Grafos
-- [Enunciados y resoluciones de parciales de grafos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/parcialesGrafos)
-
+- [Guía de instalación de Eclipse.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Instalaci%C3%B3n%20eclipse)
 
 ## Cafecito
 
