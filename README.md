@@ -22,7 +22,7 @@
     - [Ejercicios adicionales de tiempo de ejecución](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp4.1)
 - [T.P 5 - Grafos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp5)
 
-### Ejercitaciones teóricas (sin resolución)
+### Ejercitaciones teóricas
 - [Ejercitación teórica de árboles.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Consignas/T.P%203.1%20-%20Te%C3%B3rico%20de%20%C3%81rboles.pdf)
 - [Ejercitación teórica de cola de prioridades - HEAP.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Consignas/T.P%203.2%20-%20Te%C3%B3rico%20de%20Heap.pdf)
 - [Ejercitación teórica de grafos.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Consignas/T.P%205%20.1%20-%20Te%C3%B3rico%20de%20Grafos.pdf)
