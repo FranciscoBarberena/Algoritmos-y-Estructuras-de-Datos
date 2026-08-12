@@ -1,7 +1,7 @@
 # Algoritmos y Estructuras de Datos
 
 - Ejercicios y parciales resueltos de Algoritmos y Estructuras de Datos (cursada en el año 2026).
-- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, hay una versión `.zip`. [Link al archivo .zip](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Proyecto/AYED.zip)
+- Todos los ejercicios del proyecto "AYED" están subidos al repositorio. Para descargar el proyecto completo, junto con los parciales (sin incluir ejercitaciones adicionales ni teóricas), hay una versión `.zip`. [Link al archivo .zip](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Proyecto/AYED.zip)
 - [Programa de la materia](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/ProgramaDeLaMateria2026.pdf)
 
 ## Parciales
@@ -23,9 +23,9 @@
 - [T.P 5 - Grafos](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp5)
 
 ### Ejercitaciones teóricas
-- [Ejercitación teórica de árboles.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Consignas/T.P%203.1%20-%20Te%C3%B3rico%20de%20%C3%81rboles.pdf)
-- [Ejercitación teórica de cola de prioridades - HEAP.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Consignas/T.P%203.2%20-%20Te%C3%B3rico%20de%20Heap.pdf)
-- [Ejercitación teórica de grafos.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/blob/main/Consignas/T.P%205%20.1%20-%20Te%C3%B3rico%20de%20Grafos.pdf)
+- [Ejercitación teórica de árboles.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp3.1)
+- [Ejercitación teórica de cola de prioridades - HEAP.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp3.2)
+- [Ejercitación teórica de grafos.](https://github.com/FranciscoBarberena/Algoritmos-y-Estructuras-de-Datos/tree/main/Proyecto/AYED/src/tp5.1)
 
 ## Teoría
 
