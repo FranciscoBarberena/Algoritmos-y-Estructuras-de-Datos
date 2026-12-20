@@ -13,3 +13,6 @@
 # Archivos de Eclipse
 .classpath
 .project
+
+# Shell
+subir.sh
